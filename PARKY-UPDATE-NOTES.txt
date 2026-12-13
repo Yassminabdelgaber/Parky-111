@@ -1,0 +1,20 @@
+PARKY UPDATE NOTES
+==================
+
+This archive is based on the latest supplied Parky-Hero-Fullscreen-Blur.zip.
+
+Changes:
+- Reworked the first hero section into a full-screen cinematic hero using the existing realistic parking-garage photo.
+- Replaced the old illustrated scroll-road journey section with an interactive multi-level 3D garage viewer.
+- Added a locally bundled GLB garage model at public/parky-smart-garage.glb.
+- Added orbit/zoom camera controls, B2/B1/G floor switching, selectable parking-bay hotspots, and a details panel.
+- Kept all displayed availability and reservation states explicitly marked as demo data. No real booking or live garage feed is claimed.
+- Kept the existing site sections after the garage unchanged.
+
+3D viewer runtime:
+- The viewer uses Google's model-viewer web component loaded from the Google-hosted CDN in index.html.
+- The GLB model itself is local in /public, so the model asset is served by the Parky site.
+
+Build note:
+- A production build could not be run in this environment because npm dependency installation timed out and the package cache did not contain all locked dependencies.
+- Run npm install, then npm run build in the project folder before deployment.
